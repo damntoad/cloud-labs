@@ -1,0 +1,12 @@
+{
+	"name": "lr1-games", // назва Worker, частина адреси APIЛР1 · Покрокова інструкція 4 / 35
+	"main": "src/index.js", // файл з функцією fetch
+	"compatibility_date": "2026-09-01",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "lr1-db",
+			"database_id": "3fe3de72-4e01-4676-b526-6cd3771c6347"
+		}
+	] // версія поведінки платформи Workers
+}
