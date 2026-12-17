@@ -12,7 +12,7 @@ async function post(path, body) {
     body: JSON.stringify(body),
   });
   if (r.status !== 201) throw new Error(`${path}: ${r.status} ${await r.text()}`);
-  return r.json(); // створений запис разом з id
+  return r.json(); 
 }
 
 

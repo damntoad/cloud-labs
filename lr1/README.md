@@ -6,7 +6,7 @@
 
 Мова: JavaScript (бібліотеки Hono і zod)
 
-Адреса API: (вписати після етапу 3)
+Адреса API: ttps://lr1-parking.lab-cloud.workers.dev
 
 Параметри варіанта: на сторінці 8 записів, Cache-Control max-age=120, у початкових даних 12 паркомісць.
 
