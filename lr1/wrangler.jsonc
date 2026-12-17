@@ -1,6 +1,6 @@
 {
-	"name": "lr1-games", // назва Worker, частина адреси APIЛР1 · Покрокова інструкція 4 / 35
-	"main": "src/index.js", // файл з функцією fetch
+	"name": "lr1-games", 
+	"main": "src/index.js", 
 	"compatibility_date": "2026-09-01",
 	"d1_databases": [
 		{
